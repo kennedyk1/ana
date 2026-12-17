@@ -2,6 +2,8 @@
 
 Roadmaps por disciplina e exercícios autorais com resolução passo a passo.
 
+Professora: **Ana Capuano**.
+
 **[Abrir o portal](https://kennedyk1.github.io/ana/)** · [Exercícios resolvidos](https://kennedyk1.github.io/ana/exercicios/) · [Glossário](https://kennedyk1.github.io/ana/glossario/)
 
 ## Conteúdo
@@ -57,7 +59,7 @@ O progresso é salvo apenas no navegador utilizado. Não há cadastro, envio de 
 
 ## Conteúdo publicado
 
-Somente textos, roadmaps e exercícios elaborados para o projeto. Não são publicados documentos originais do acervo, nomes de pessoas, dados de alunos, notas, chamadas ou entregas de atividades.
+Somente textos, roadmaps e exercícios elaborados para o projeto. Não são publicados documentos originais do acervo, nomes de alunos, dados de alunos, notas, chamadas ou entregas de atividades.
 
 ## Editar e publicar
 

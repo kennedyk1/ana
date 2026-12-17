@@ -14,5 +14,6 @@
 @media(min-width:761px){.sidebar-inner{max-height:calc(100dvh - 130px);overflow-y:auto;padding-right:4px}}
 @media(max-width:760px){.stats-strip>div{flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;padding-left:22px}}
 @media(max-width:430px){.visual-dots{right:0}.header-inner nav{gap:14px}}
+.hero-copy>.teacher-credit{margin-top:16px;font-size:17px;color:var(--green)}.footer-note strong{display:inline-block;margin-bottom:6px;color:var(--green);font-size:16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{body{background:white;color:#111;font-size:11pt}.site-header,.site-footer,.roadmap-sidebar,.filter-panel,.module-completion,.hero-visual,.skip-link,.toast{display:none!important}.wrap{width:100%}.roadmap-layout,.exercise-grid,.lesson-grid{display:block}.page-hero{padding:0 0 20px}.module-panel,.exercise-card{border:1px solid #ccc;break-inside:avoid;box-shadow:none;padding:15px;margin-bottom:20px}.module-panel{break-inside:auto}.solution-body{display:block}.page-hero h1{font-size:30pt}.statement,.solution-body ol{font-size:10pt}.course-brief{display:block}.module-outline{display:none}a{color:#111}.solution summary{font-size:10pt}}

@@ -2,6 +2,8 @@
 
 Entenda o patrimônio. Aprenda a registrar e interpretar.
 
+Professora: **Ana Capuano**.
+
 [Estudar no site](https://kennedyk1.github.io/ana/disciplinas/introducao-a-contabilidade/) · [Banco de exercícios](https://kennedyk1.github.io/ana/exercicios/?disciplina=introducao-a-contabilidade)
 
 ## Antes de começar

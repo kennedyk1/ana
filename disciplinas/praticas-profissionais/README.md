@@ -2,6 +2,8 @@
 
 Da implantação da empresa ao fechamento contábil.
 
+Professora: **Ana Capuano**.
+
 [Estudar no site](https://kennedyk1.github.io/ana/disciplinas/praticas-profissionais/) · [Banco de exercícios](https://kennedyk1.github.io/ana/exercicios/?disciplina=praticas-profissionais)
 
 ## Antes de começar
