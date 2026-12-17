@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Gera o portal e os roadmaps a partir do conteúdo autoral em JSON."""
 import argparse
+import hashlib
 import html
 import json
 import shutil
@@ -13,6 +14,7 @@ MODULES = [m for c in COURSES for m in c['modulos']]
 EXERCISES = [e for m in MODULES for e in m['exercicios']]
 SITE = 'https://kennedyk1.github.io/ana/'
 REPO = 'https://github.com/kennedyk1/ana'
+CSS_VERSION = hashlib.sha256((ROOT / 'assets/style.css').read_bytes()).hexdigest()[:12]
 H = html.escape
 
 
@@ -43,7 +45,7 @@ def layout(title, description, body, base='./', active='inicio'):
     return f'''<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{H(title)} · ANA</title><meta name="description" content="{H(description, quote=True)}"><meta name="theme-color" content="#174c3e"><meta name="color-scheme" content="light">
-<link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css"><script src="{base}assets/app.js" defer></script></head>
+<link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css?v={CSS_VERSION}"><script src="{base}assets/app.js" defer></script></head>
 <body><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="{base}" aria-label="ANA, início"><span class="brand-symbol" aria-hidden="true">a</span><span>ana<span class="brand-caption">ciências contábeis</span></span></a><nav aria-label="Navegação principal">{nav}</nav><a class="repo-link" href="{REPO}" target="_blank" rel="noopener noreferrer">GitHub {arrow()}</a></div></header>
 <main id="conteudo">{body}</main>
