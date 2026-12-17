@@ -1,0 +1,1650 @@
+{
+  "versao": 1,
+  "titulo": "ANA · Ciências Contábeis",
+  "atualizado": "2026-12-17",
+  "descricao": "Roadmaps de estudo e exercícios autorais com resolução passo a passo.",
+  "disciplinas": [
+    {
+      "id": "introducao-a-contabilidade",
+      "sigla": "IC",
+      "titulo": "Introdução à Contabilidade",
+      "subtitulo": "Entenda o patrimônio. Aprenda a registrar e interpretar.",
+      "descricao": "Uma sequência de nove módulos para construir a base contábil, das primeiras definições à avaliação de ativos e elaboração de demonstrações.",
+      "requisito": "Comece por aqui. Não é necessário conhecimento prévio de contabilidade.",
+      "resultado": "Classificar fatos patrimoniais, registrar operações e interpretar um balanço e uma demonstração do resultado simples.",
+      "modulos": [
+        {
+          "numero": 1,
+          "parte": "Fundamentos",
+          "titulo": "História e fundamentos",
+          "resumo": "Por que a contabilidade surgiu e como os registros se transformam em informação para decidir.",
+          "objetivos": [
+            "Relacionar o controle patrimonial às necessidades das organizações.",
+            "Distinguir um documento de origem, um registro e um relatório contábil.",
+            "Compreender a finalidade de uma linguagem contábil comum."
+          ],
+          "licoes": [
+            {
+              "titulo": "Do fato ao relatório",
+              "texto": "Uma compra, uma venda ou um pagamento deixam evidências. A contabilidade identifica esses fatos, registra seus efeitos e organiza os saldos em relatórios. A possibilidade de seguir esse caminho permite conferir de onde veio uma informação."
+            },
+            {
+              "titulo": "Evolução e padronização",
+              "texto": "O aumento das trocas e a separação entre proprietários e gestores ampliaram a necessidade de registros organizados. As normas estabelecem critérios comuns de reconhecimento, mensuração e apresentação; sua aplicação depende das características de cada operação."
+            }
+          ],
+          "criterio": "Explique o caminho de uma operação até um relatório e por que a consistência dos critérios importa.",
+          "exercicios": [
+            {
+              "titulo": "Da compra ao balanço",
+              "enunciado": [
+                "Uma empresa compra mercadorias a prazo por R$ 2.000,00. Organize a sequência: documento de origem, registro contábil, contas movimentadas e apresentação no balanço."
+              ],
+              "passos": [
+                "A nota fiscal e os demais comprovantes da compra fornecem a evidência da operação.",
+                "O registro é: débito em Estoques de R$ 2.000,00 e crédito em Fornecedores de R$ 2.000,00.",
+                "O estoque representa um recurso da empresa; a obrigação com o fornecedor representa um passivo.",
+                "No balanço, o ativo e o passivo aumentam em R$ 2.000,00. O patrimônio líquido permanece igual."
+              ],
+              "resposta": "Estoques + R$ 2.000,00; fornecedores + R$ 2.000,00; efeito no patrimônio líquido: zero.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "ic-01-e01"
+            },
+            {
+              "titulo": "Critérios que permitem comparar",
+              "enunciado": [
+                "Duas empresas prestam, em dezembro, serviços de R$ 5.000,00 já concluídos e aceitos. Ambas receberão em janeiro. Uma registra a receita em dezembro; a outra, apenas em janeiro. Adote o regime de competência e explique o efeito na comparação. Desconsidere custos e tributos."
+              ],
+              "passos": [
+                "A prestação concluída em dezembro é o fato que gera a receita nas condições do enunciado.",
+                "Em dezembro, cada empresa reconhece Clientes a débito e Receita de serviços a crédito, por R$ 5.000,00.",
+                "Em janeiro, o recebimento aumenta Bancos e reduz Clientes; não gera uma segunda receita.",
+                "Usar meses diferentes para o mesmo fato distorce a comparação dos resultados de dezembro."
+              ],
+              "resposta": "As duas reconhecem receita de R$ 5.000,00 em dezembro; janeiro registra apenas o recebimento.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "ic-01-e02"
+            }
+          ],
+          "id": "ic-01"
+        },
+        {
+          "numero": 2,
+          "parte": "Fundamentos",
+          "titulo": "Contabilidade nos negócios",
+          "resumo": "Quem usa a informação e quais perguntas os relatórios ajudam a responder.",
+          "objetivos": [
+            "Identificar usuários internos e externos da informação contábil.",
+            "Relacionar relatórios a decisões operacionais e financeiras.",
+            "Distinguir resultado do período de entrada e saída de dinheiro."
+          ],
+          "licoes": [
+            {
+              "titulo": "Usuários e perguntas",
+              "texto": "A gestão acompanha custos, margens e recursos disponíveis. Credores analisam obrigações e capacidade de pagamento. Investidores observam patrimônio e desempenho. Um mesmo conjunto de registros pode apoiar perguntas diferentes."
+            },
+            {
+              "titulo": "Resultado e caixa",
+              "texto": "Receber dinheiro e obter lucro são acontecimentos distintos. Uma venda pode gerar receita antes do recebimento; um empréstimo gera caixa e uma obrigação, sem gerar receita. A interpretação exige observar a natureza de cada fato."
+            }
+          ],
+          "criterio": "Identifique o usuário, a informação necessária e a diferença entre lucro e recebimento.",
+          "exercicios": [
+            {
+              "titulo": "Quem precisa de qual informação?",
+              "enunciado": [
+                "No mês, uma empresa tem receita de R$ 10.000,00, custo de R$ 6.000,00 e despesas de R$ 2.500,00. A gestão quer conhecer a margem; um credor quer avaliar vencimentos. Calcule o resultado e indique o relatório ou controle útil a cada um."
+              ],
+              "passos": [
+                "O resultado é R$ 10.000,00 − R$ 6.000,00 − R$ 2.500,00 = R$ 1.500,00.",
+                "A margem líquida deste caso é R$ 1.500,00 ÷ R$ 10.000,00 = 15%.",
+                "A gestão pode usar a demonstração do resultado para acompanhar a composição dessa margem.",
+                "O credor precisa também do balanço, dos vencimentos das obrigações e da projeção de caixa; o lucro isolado não descreve todos os pagamentos."
+              ],
+              "resposta": "Lucro de R$ 1.500,00 e margem de 15%; a análise de vencimentos requer informações patrimoniais e de caixa.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "10000-6000-2500",
+                  1500
+                ]
+              ],
+              "id": "ic-02-e01"
+            },
+            {
+              "titulo": "Vender e receber em momentos diferentes",
+              "enunciado": [
+                "Foram realizadas vendas de R$ 12.000,00, das quais R$ 5.000,00 foram recebidos no período. O custo das vendas foi R$ 7.000,00 e as demais despesas, R$ 2.000,00. Não havia clientes a receber no início. Desconsidere tributos. Apure o lucro e o saldo de clientes."
+              ],
+              "passos": [
+                "Reconheça a receita total das vendas: R$ 12.000,00.",
+                "Confronte a receita com o custo e as despesas: R$ 12.000,00 − R$ 7.000,00 − R$ 2.000,00 = R$ 3.000,00.",
+                "O valor ainda não recebido é R$ 12.000,00 − R$ 5.000,00 = R$ 7.000,00.",
+                "Os R$ 5.000,00 são recebimentos de clientes. Sem dados sobre pagamentos, não é possível determinar o fluxo de caixa líquido do período."
+              ],
+              "resposta": "Lucro: R$ 3.000,00. Clientes a receber: R$ 7.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "12000-7000-2000",
+                  3000
+                ],
+                [
+                  "12000-5000",
+                  7000
+                ]
+              ],
+              "id": "ic-02-e02"
+            }
+          ],
+          "id": "ic-02"
+        },
+        {
+          "numero": 3,
+          "parte": "Fundamentos",
+          "titulo": "Patrimônio e suas variações",
+          "resumo": "Bens, direitos, obrigações e a equação que conecta os elementos patrimoniais.",
+          "objetivos": [
+            "Classificar elementos em ativo, passivo e patrimônio líquido.",
+            "Interpretar origens e aplicações de recursos.",
+            "Relacionar receitas e despesas às mudanças do patrimônio líquido."
+          ],
+          "licoes": [
+            {
+              "titulo": "A equação patrimonial",
+              "texto": "O ativo reúne recursos econômicos presentes controlados pela entidade em decorrência de eventos passados. O passivo reúne obrigações presentes de transferir recursos econômicos. O patrimônio líquido corresponde à participação residual: ativo menos passivo."
+            },
+            {
+              "titulo": "Fatos e resultado",
+              "texto": "A compra de um estoque à vista troca um ativo por outro. Já a venda envolve receita e baixa do custo do estoque vendido. Para compreender a mudança no patrimônio, acompanhe todas as contas envolvidas e o efeito no resultado."
+            }
+          ],
+          "criterio": "Monte uma equação patrimonial e justifique o efeito de cada operação.",
+          "exercicios": [
+            {
+              "titulo": "Descobrindo o patrimônio líquido",
+              "enunciado": [
+                "Uma empresa apresenta caixa de R$ 24.000,00, estoques de R$ 16.000,00 e equipamentos de R$ 30.000,00. Deve R$ 18.000,00 a fornecedores e R$ 22.000,00 de empréstimos. Determine ativo, passivo e patrimônio líquido."
+              ],
+              "passos": [
+                "Ativo = R$ 24.000,00 + R$ 16.000,00 + R$ 30.000,00 = R$ 70.000,00.",
+                "Passivo = R$ 18.000,00 + R$ 22.000,00 = R$ 40.000,00.",
+                "Patrimônio líquido = R$ 70.000,00 − R$ 40.000,00 = R$ 30.000,00.",
+                "Confira: R$ 70.000,00 = R$ 40.000,00 + R$ 30.000,00."
+              ],
+              "resposta": "Ativo: R$ 70.000,00; passivo: R$ 40.000,00; patrimônio líquido: R$ 30.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "24000+16000+30000",
+                  70000
+                ],
+                [
+                  "70000-18000-22000",
+                  30000
+                ]
+              ],
+              "id": "ic-03-e01"
+            },
+            {
+              "titulo": "Acompanhe quatro operações",
+              "enunciado": [
+                "Uma empresa inicia com aporte de capital em dinheiro de R$ 40.000,00. Depois recebe empréstimo de R$ 10.000,00, compra estoque à vista por R$ 12.000,00 e vende todo esse estoque à vista por R$ 20.000,00. Não há juros, despesas ou tributos neste exercício. Apure o saldo final de caixa e o patrimônio líquido."
+              ],
+              "passos": [
+                "Após o aporte: caixa de R$ 40.000,00 e capital de R$ 40.000,00.",
+                "O empréstimo leva o caixa a R$ 50.000,00 e cria passivo de R$ 10.000,00.",
+                "A compra deixa caixa de R$ 38.000,00 e estoque de R$ 12.000,00.",
+                "A venda eleva o caixa a R$ 58.000,00, zera o estoque e produz lucro de R$ 20.000,00 − R$ 12.000,00 = R$ 8.000,00.",
+                "O patrimônio líquido final é R$ 40.000,00 + R$ 8.000,00 = R$ 48.000,00. Confira: ativo de R$ 58.000,00 = passivo de R$ 10.000,00 + PL de R$ 48.000,00."
+              ],
+              "resposta": "Caixa final: R$ 58.000,00; lucro: R$ 8.000,00; patrimônio líquido: R$ 48.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "40000+10000-12000+20000",
+                  58000
+                ],
+                [
+                  "40000+20000-12000",
+                  48000
+                ]
+              ],
+              "id": "ic-03-e02"
+            }
+          ],
+          "id": "ic-03"
+        },
+        {
+          "numero": 4,
+          "parte": "Registro e informação",
+          "titulo": "Escrituração contábil",
+          "resumo": "Registre fatos com partidas dobradas e acompanhe os saldos até as demonstrações.",
+          "objetivos": [
+            "Aplicar débitos e créditos conforme a natureza das contas.",
+            "Organizar lançamentos no Diário e movimentos no Razão.",
+            "Elaborar balancetes e compreender seus limites de conferência."
+          ],
+          "licoes": [
+            {
+              "titulo": "Débito e crédito",
+              "texto": "Ativos e despesas, em regra, aumentam por débito. Passivos, patrimônio líquido e receitas, em regra, aumentam por crédito. As contas retificadoras têm natureza oposta à do grupo que ajustam. Todo lançamento mantém igualdade entre o total debitado e o total creditado."
+            },
+            {
+              "titulo": "Do Diário ao balancete",
+              "texto": "O Diário acompanha a ordem dos fatos; o Razão agrupa movimentos por conta. O balancete resume os saldos e permite conferir a igualdade de débitos e créditos. Essa igualdade não detecta, por si só, uma operação omitida ou um valor incorreto lançado nos dois lados."
+            }
+          ],
+          "criterio": "Registre compra e venda, confira os saldos e explique por que um balancete equilibrado ainda exige revisão.",
+          "exercicios": [
+            {
+              "titulo": "Lançamentos de um ciclo comercial",
+              "enunciado": [
+                "Registre: aporte de R$ 30.000,00 em caixa; compra de estoque à vista de R$ 8.000,00; venda a prazo de R$ 5.000,00, cujo custo foi R$ 3.000,00. Desconsidere tributos e outras operações. Apure os saldos e o resultado."
+              ],
+              "passos": [
+                "Aporte: D — Caixa R$ 30.000,00; C — Capital R$ 30.000,00.",
+                "Compra: D — Estoques R$ 8.000,00; C — Caixa R$ 8.000,00.",
+                "Venda: D — Clientes R$ 5.000,00; C — Receita de vendas R$ 5.000,00.",
+                "Baixa do custo: D — CMV R$ 3.000,00; C — Estoques R$ 3.000,00.",
+                "Saldos de ativos: Caixa R$ 22.000,00; Estoques R$ 5.000,00; Clientes R$ 5.000,00. Total: R$ 32.000,00.",
+                "Resultado: R$ 5.000,00 − R$ 3.000,00 = R$ 2.000,00. Antes do encerramento, débitos e créditos do balancete somam R$ 35.000,00 cada."
+              ],
+              "resposta": "Ativo de R$ 32.000,00 e lucro de R$ 2.000,00; o capital inicial mais o lucro explica o ativo final.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "22000+5000+5000+3000",
+                  35000
+                ],
+                [
+                  "30000+5000",
+                  35000
+                ]
+              ],
+              "id": "ic-04-e01"
+            },
+            {
+              "titulo": "O balancete equilibrou, mas existe um erro",
+              "enunciado": [
+                "Uma compra a prazo de estoque de R$ 4.000,00 foi registrada por R$ 400,00, tanto no débito quanto no crédito. O balancete apresenta totais iguais de R$ 25.000,00. Identifique o erro e faça o ajuste complementar."
+              ],
+              "passos": [
+                "A igualdade foi preservada porque o mesmo valor incorreto entrou nos dois lados.",
+                "A diferença a complementar é R$ 4.000,00 − R$ 400,00 = R$ 3.600,00.",
+                "Ajuste: D — Estoques R$ 3.600,00; C — Fornecedores R$ 3.600,00.",
+                "Os novos totais do balancete são R$ 28.600,00 em cada lado. A conferência com o documento de origem detecta o erro que a soma isolada não detecta."
+              ],
+              "resposta": "Complementar estoque e fornecedores em R$ 3.600,00; débitos e créditos passam a R$ 28.600,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "4000-400",
+                  3600
+                ],
+                [
+                  "25000+3600",
+                  28600
+                ]
+              ],
+              "id": "ic-04-e02"
+            }
+          ],
+          "id": "ic-04"
+        },
+        {
+          "numero": 5,
+          "parte": "Registro e informação",
+          "titulo": "Qualidade da informação",
+          "resumo": "Avalie o que torna um relatório útil e compreensível para seus usuários.",
+          "objetivos": [
+            "Distinguir relevância e representação fidedigna.",
+            "Reconhecer comparabilidade, verificabilidade, tempestividade e compreensibilidade.",
+            "Explicar critérios e estimativas sem ocultar incertezas."
+          ],
+          "licoes": [
+            {
+              "titulo": "Características fundamentais",
+              "texto": "A relevância está ligada à capacidade da informação de fazer diferença nas decisões. A representação fidedigna exige descrever o fenômeno de forma completa, neutra e livre de erro no processo de produção da informação. Estimativas podem ser úteis quando suas premissas e incertezas são explicadas."
+            },
+            {
+              "titulo": "Características de melhoria",
+              "texto": "Comparabilidade, verificabilidade, tempestividade e compreensibilidade aumentam a utilidade da informação. Aplicar critérios consistentes facilita comparar períodos; documentar cálculos permite conferi-los; apresentar a informação em tempo e com clareza facilita sua utilização."
+            }
+          ],
+          "criterio": "Associe uma deficiência de relatório à característica afetada e proponha uma correção.",
+          "exercicios": [
+            {
+              "titulo": "Um relatório entregue tarde demais",
+              "enunciado": [
+                "Um relatório mensal correto e verificável só é entregue seis meses depois, quando as decisões de compra daquele mês já foram tomadas. Qual característica de melhoria está comprometida? Como melhorar o processo?"
+              ],
+              "passos": [
+                "O problema principal é a tempestividade: a informação chegou depois do momento em que poderia apoiar aquelas decisões.",
+                "Os números podem estar corretos e, ainda assim, ter utilidade reduzida para a decisão descrita.",
+                "A melhoria é estabelecer um fechamento periódico com responsabilidades e prazos, mantendo a conferência das informações."
+              ],
+              "resposta": "Tempestividade; reduzir o prazo de fechamento e disponibilização com conferências definidas.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "ic-05-e01"
+            },
+            {
+              "titulo": "Estimativa com premissas visíveis",
+              "enunciado": [
+                "Duas empresas estimam uma perda de R$ 600,00 em recebíveis. Uma mostra apenas o valor final. A outra informa a base de R$ 20.000,00, a taxa estimada de 3% e como revisará essa taxa. Explique por que a segunda apresentação permite uma análise melhor."
+              ],
+              "passos": [
+                "O cálculo pode ser reproduzido: R$ 20.000,00 × 3% = R$ 600,00.",
+                "A explicação das premissas e do processo de revisão facilita a verificabilidade e a compreensão.",
+                "A descrição da incerteza ajuda a representar o fenômeno de forma mais completa. Uma estimativa continua sujeita a revisão mesmo quando seu cálculo está correto."
+              ],
+              "resposta": "A base, a taxa e o processo de revisão tornam a estimativa mais compreensível e verificável.",
+              "nivel": "Fundamentos",
+              "verificacoes": [
+                [
+                  "20000*0.03",
+                  600
+                ]
+              ],
+              "id": "ic-05-e02"
+            }
+          ],
+          "id": "ic-05"
+        },
+        {
+          "numero": 6,
+          "parte": "Aplicações",
+          "titulo": "Disponibilidades e recebíveis",
+          "resumo": "Concilie bancos e acompanhe os direitos de recebimento da empresa.",
+          "objetivos": [
+            "Distinguir caixa, depósitos bancários e aplicações financeiras.",
+            "Identificar diferenças entre extrato e razão bancário.",
+            "Apresentar recebíveis considerando estimativas de perdas."
+          ],
+          "licoes": [
+            {
+              "titulo": "Conciliação bancária",
+              "texto": "O extrato e o Razão podem apresentar saldos diferentes por registros pendentes ou diferenças de momento. Tarifas e recebimentos ainda não escriturados exigem registro. Um pagamento já registrado pela empresa, mas ainda não processado pelo banco, exige acompanhamento na conciliação."
+            },
+            {
+              "titulo": "Contas a receber",
+              "texto": "Vendas a prazo geram direitos de recebimento. Seu acompanhamento inclui vencimento, cobrança e avaliação de perdas esperadas. Uma estimativa de perda reduz o valor contábil líquido dos recebíveis por meio de conta retificadora, sem apagar automaticamente o direito bruto."
+            }
+          ],
+          "criterio": "Concilie dois saldos bancários e calcule o valor líquido de uma carteira de recebíveis.",
+          "exercicios": [
+            {
+              "titulo": "Conciliação de fim de mês",
+              "enunciado": [
+                "O Razão de Bancos mostra R$ 9.800,00; o extrato, R$ 11.200,00. O extrato contém tarifa de R$ 100,00 e recebimento de cliente de R$ 500,00 ainda não registrados. Um cheque de R$ 1.000,00 já foi registrado pela empresa e ainda não foi compensado. Concilie os saldos."
+              ],
+              "passos": [
+                "Ajuste o Razão pela tarifa: R$ 9.800,00 − R$ 100,00 = R$ 9.700,00.",
+                "Registre o recebimento: R$ 9.700,00 + R$ 500,00 = R$ 10.200,00.",
+                "Na conciliação do extrato, desconte o cheque pendente: R$ 11.200,00 − R$ 1.000,00 = R$ 10.200,00.",
+                "Lançamentos: D — Despesa bancária R$ 100,00 / C — Bancos R$ 100,00; D — Bancos R$ 500,00 / C — Clientes R$ 500,00. O cheque não deve ser registrado uma segunda vez."
+              ],
+              "resposta": "Saldo conciliado: R$ 10.200,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "9800-100+500",
+                  10200
+                ],
+                [
+                  "11200-1000",
+                  10200
+                ]
+              ],
+              "id": "ic-06-e01"
+            },
+            {
+              "titulo": "Valor líquido dos recebíveis",
+              "enunciado": [
+                "Uma carteira tem saldo bruto de clientes de R$ 20.000,00. Para o exercício, a estimativa de perda é de 3% sobre a carteira e não há saldo anterior de perdas estimadas. Calcule a estimativa e o valor líquido."
+              ],
+              "passos": [
+                "Perda estimada: R$ 20.000,00 × 3% = R$ 600,00.",
+                "Registro: D — Despesa com perdas estimadas R$ 600,00; C — Perdas estimadas em recebíveis R$ 600,00.",
+                "A conta creditada é retificadora do ativo. Valor líquido: R$ 20.000,00 − R$ 600,00 = R$ 19.400,00."
+              ],
+              "resposta": "Estimativa de R$ 600,00 e recebíveis líquidos de R$ 19.400,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "20000*(1-0.03)",
+                  19400
+                ]
+              ],
+              "id": "ic-06-e02"
+            }
+          ],
+          "id": "ic-06"
+        },
+        {
+          "numero": 7,
+          "parte": "Aplicações",
+          "titulo": "Estoques",
+          "resumo": "Da aquisição à venda: composição do custo, métodos de avaliação e baixa do estoque.",
+          "objetivos": [
+            "Compor o custo de aquisição com base nas condições da compra.",
+            "Aplicar PEPS e custo médio em situações simples.",
+            "Relacionar inventário, custo da venda e saldo final."
+          ],
+          "licoes": [
+            {
+              "titulo": "Composição do custo",
+              "texto": "O custo do estoque inclui valores de compra e gastos necessários para trazer os itens à condição e localização atuais. Descontos comerciais e tributos recuperáveis reduzem o valor que integra o custo. A possibilidade de recuperar um tributo precisa estar definida nas condições do caso."
+            },
+            {
+              "titulo": "Movimentação e avaliação",
+              "texto": "O inventário permanente acompanha entradas e saídas ao longo do período; o periódico depende da apuração do estoque ao final do intervalo. PEPS e custo médio atribuem custos às saídas e ao estoque final. A comparação exige usar as mesmas quantidades e operações."
+            }
+          ],
+          "criterio": "Concilie custo disponível, custo vendido e estoque final em dois métodos.",
+          "exercicios": [
+            {
+              "titulo": "PEPS e média ponderada",
+              "enunciado": [
+                "O estoque começa com 100 unidades a R$ 10,00. Antes de qualquer venda, são compradas mais 50 unidades a R$ 14,00. Depois, vendem-se 120 unidades. Calcule CMV e estoque final por PEPS e por média ponderada. Não há fretes ou tributos."
+              ],
+              "passos": [
+                "Disponível: 150 unidades e custo de R$ 1.000,00 + R$ 700,00 = R$ 1.700,00.",
+                "PEPS: saem as primeiras 100 unidades a R$ 10,00 e 20 a R$ 14,00. CMV = R$ 1.280,00. Restam 30 unidades a R$ 14,00 = R$ 420,00.",
+                "Média: R$ 1.700,00 ÷ 150 = R$ 11,333333… por unidade. Mantenha a precisão até o resultado final.",
+                "CMV pela média: 120 × R$ 11,333333… = R$ 1.360,00. Estoque final: R$ 340,00.",
+                "Confira em ambos: CMV + estoque final = R$ 1.700,00."
+              ],
+              "resposta": "PEPS: CMV R$ 1.280,00 e estoque R$ 420,00. Média: CMV R$ 1.360,00 e estoque R$ 340,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "100*10+20*14",
+                  1280
+                ],
+                [
+                  "1700/150*120",
+                  1360
+                ],
+                [
+                  "1700-1360",
+                  340
+                ]
+              ],
+              "id": "ic-07-e01"
+            },
+            {
+              "titulo": "Qual valor entra no estoque?",
+              "enunciado": [
+                "Uma compra tem preço de tabela de R$ 10.000,00 e desconto comercial de R$ 1.000,00. O valor líquido da nota, R$ 9.000,00, inclui R$ 1.800,00 de tributos integralmente recuperáveis neste caso. Há frete adicional de R$ 500,00, sem tributos recuperáveis. Determine o custo do estoque."
+              ],
+              "passos": [
+                "Preço após o desconto: R$ 10.000,00 − R$ 1.000,00 = R$ 9.000,00.",
+                "Retire os tributos recuperáveis: R$ 9.000,00 − R$ 1.800,00 = R$ 7.200,00.",
+                "Acrescente o frete necessário para trazer as mercadorias: R$ 7.200,00 + R$ 500,00 = R$ 7.700,00.",
+                "Registre os R$ 1.800,00 recuperáveis em conta própria do ativo; o direito de recuperação não integra o custo neste enunciado."
+              ],
+              "resposta": "Custo do estoque: R$ 7.700,00; tributos a recuperar: R$ 1.800,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "10000-1000-1800+500",
+                  7700
+                ]
+              ],
+              "id": "ic-07-e02"
+            }
+          ],
+          "id": "ic-07"
+        },
+        {
+          "numero": 8,
+          "parte": "Aplicações",
+          "titulo": "Ativos especiais e despesas antecipadas",
+          "resumo": "Identifique benefícios futuros e acompanhe sua apropriação ao resultado.",
+          "objetivos": [
+            "Distinguir pagamento antecipado de despesa já incorrida.",
+            "Apropriar seguros e outros benefícios ao período de consumo.",
+            "Analisar ativos especiais segundo as premissas de utilização."
+          ],
+          "licoes": [
+            {
+              "titulo": "Despesas pagas antecipadamente",
+              "texto": "O pagamento de um seguro que cobre vários meses pode representar inicialmente um direito a benefícios futuros. À medida que a cobertura é consumida, o valor correspondente é apropriado como custo ou despesa. O pagamento e o reconhecimento no resultado têm momentos diferentes."
+            },
+            {
+              "titulo": "Ativos com uso continuado",
+              "texto": "Certos conteúdos e direitos podem gerar receitas em mais de uma utilização. Sua análise requer conhecer o controle do recurso, os benefícios esperados e o critério de apropriação aplicável. Um exercício deve declarar essas premissas antes de pedir o cálculo."
+            }
+          ],
+          "criterio": "Separe pagamento, consumo do benefício e saldo ainda a apropriar.",
+          "exercicios": [
+            {
+              "titulo": "Seguro anual pago antecipadamente",
+              "enunciado": [
+                "Em 1º de outubro, a empresa paga seguro de R$ 2.400,00 para 12 meses de cobertura, iniciada nessa data. Adote meses de igual valor. Determine a despesa acumulada e o ativo em 31 de dezembro."
+              ],
+              "passos": [
+                "Valor mensal: R$ 2.400,00 ÷ 12 = R$ 200,00.",
+                "Foram consumidos três meses: outubro, novembro e dezembro.",
+                "Despesa acumulada: 3 × R$ 200,00 = R$ 600,00.",
+                "Saldo de despesas antecipadas: R$ 2.400,00 − R$ 600,00 = R$ 1.800,00. Na apropriação mensal: D — Despesa com seguros / C — Seguros a apropriar, por R$ 200,00."
+              ],
+              "resposta": "Despesa de R$ 600,00 e saldo no ativo de R$ 1.800,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "2400/12*3",
+                  600
+                ],
+                [
+                  "2400-600",
+                  1800
+                ]
+              ],
+              "id": "ic-08-e01"
+            },
+            {
+              "titulo": "Benefício que continua após uma utilização",
+              "enunciado": [
+                "Um conteúdo controlado pela empresa foi reconhecido como ativo por R$ 12.000,00. Para este exercício, a política definida apropria o custo proporcionalmente ao consumo estimado dos benefícios. O período consumiu 25% desses benefícios, e o direito de uso permaneceu com a empresa. Calcule a apropriação e o saldo."
+              ],
+              "passos": [
+                "A premissa de consumo do período é de 25%, explicitamente definida no enunciado.",
+                "Apropriação: R$ 12.000,00 × 25% = R$ 3.000,00.",
+                "Valor ainda a apropriar: R$ 12.000,00 − R$ 3.000,00 = R$ 9.000,00.",
+                "A utilização não extinguiu o direito controlado. O saldo reflete os benefícios restantes segundo a política didática informada, sem pretender definir um tratamento geral para todo conteúdo digital."
+              ],
+              "resposta": "Apropriação de R$ 3.000,00 e saldo de R$ 9.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "12000*0.25",
+                  3000
+                ]
+              ],
+              "id": "ic-08-e02"
+            }
+          ],
+          "id": "ic-08"
+        },
+        {
+          "numero": 9,
+          "parte": "Aplicações",
+          "titulo": "Realizável a longo prazo",
+          "resumo": "Classifique direitos e compreenda o efeito do tempo na mensuração.",
+          "objetivos": [
+            "Relacionar vencimentos ao ciclo operacional e à classificação patrimonial.",
+            "Distinguir valor nominal e valor presente.",
+            "Acompanhar a apropriação de juros em um recebível simples."
+          ],
+          "licoes": [
+            {
+              "titulo": "Prazos e classificação",
+              "texto": "A classificação entre circulante e não circulante depende da natureza do direito, do ciclo operacional e dos critérios de apresentação aplicáveis. Nos casos simples com ciclo normal de 12 meses, os prazos fornecidos ajudam a separar os direitos de curto e longo prazo."
+            },
+            {
+              "titulo": "Valor do dinheiro no tempo",
+              "texto": "O valor nominal de um recebimento futuro pode diferir de seu valor na data inicial. Em um exemplo com taxa efetiva conhecida, o valor presente é obtido descontando o fluxo futuro. O desconto é apropriado ao longo do prazo por meio da receita financeira."
+            }
+          ],
+          "criterio": "Classifique direitos com as premissas fornecidas e reconcilie valor presente, juros e valor nominal.",
+          "exercicios": [
+            {
+              "titulo": "Curto ou longo prazo?",
+              "enunciado": [
+                "Na data do balanço, uma empresa tem ciclo operacional normal de 12 meses. Dois créditos comuns de clientes vencem em 8 meses, R$ 6.000,00, e em 18 meses, R$ 9.000,00. Não há outras condições especiais nem ajuste de mensuração neste exercício. Classifique os direitos."
+              ],
+              "passos": [
+                "O crédito de R$ 6.000,00 vence dentro dos próximos 12 meses e integra o ativo circulante.",
+                "O crédito de R$ 9.000,00 vence depois desse intervalo e integra o realizável a longo prazo, no ativo não circulante.",
+                "O total dos direitos continua em R$ 15.000,00; a classificação apenas distribui esse total entre os grupos."
+              ],
+              "resposta": "Circulante: R$ 6.000,00. Realizável a longo prazo: R$ 9.000,00.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "ic-09-e01"
+            },
+            {
+              "titulo": "Do valor presente ao recebimento",
+              "enunciado": [
+                "Um direito de recebimento de R$ 12.100,00 vence em dois anos. Para este caso, a taxa efetiva é de 10% ao ano, sem outros fluxos, tributos ou perdas. Calcule o valor presente e os juros apropriados a cada ano."
+              ],
+              "passos": [
+                "Valor presente = R$ 12.100,00 ÷ (1,10)² = R$ 10.000,00.",
+                "Ajuste inicial: R$ 12.100,00 − R$ 10.000,00 = R$ 2.100,00, reduzindo o valor nominal até o valor presente.",
+                "Ano 1: juros de 10% × R$ 10.000,00 = R$ 1.000,00; saldo de R$ 11.000,00.",
+                "Ano 2: juros de 10% × R$ 11.000,00 = R$ 1.100,00; saldo de R$ 12.100,00.",
+                "A soma das receitas financeiras é R$ 2.100,00 e o saldo final coincide com o recebimento contratado."
+              ],
+              "resposta": "Valor presente: R$ 10.000,00. Juros: R$ 1.000,00 no primeiro ano e R$ 1.100,00 no segundo.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "12100/(1.1**2)",
+                  10000
+                ],
+                [
+                  "10000*0.1+11000*0.1",
+                  2100
+                ]
+              ],
+              "id": "ic-09-e02"
+            }
+          ],
+          "id": "ic-09"
+        }
+      ]
+    },
+    {
+      "id": "praticas-profissionais",
+      "sigla": "PP",
+      "titulo": "Práticas Profissionais",
+      "subtitulo": "Da implantação da empresa ao fechamento contábil.",
+      "descricao": "Um módulo preparatório e onze etapas para aplicar a contabilidade de uma indústria fictícia, conectar controles e produzir relatórios consistentes.",
+      "requisito": "Conhecimentos de escrituração, patrimônio, competência e estoques. A trilha de Introdução à Contabilidade oferece essa base.",
+      "resultado": "Organizar a escrituração de operações industriais, apoiar os cálculos em controles auxiliares e conferir o fechamento contábil.",
+      "modulos": [
+        {
+          "numero": 0,
+          "parte": "Implantação",
+          "titulo": "Preparação e plano de contas",
+          "resumo": "Configure a estrutura de trabalho antes de registrar as operações.",
+          "objetivos": [
+            "Organizar contas por natureza patrimonial e de resultado.",
+            "Definir controles auxiliares com critérios consistentes.",
+            "Conferir a correspondência entre sistema contábil e planilha."
+          ],
+          "licoes": [
+            {
+              "titulo": "Plano de contas",
+              "texto": "O plano reúne códigos, títulos, grupos e funções das contas utilizadas. Contas sintéticas agregam informações; contas analíticas recebem os registros detalhados. A estrutura deve permitir identificar a natureza de cada saldo e produzir os relatórios necessários."
+            },
+            {
+              "titulo": "Um fluxo de trabalho conferível",
+              "texto": "Organize o período, os documentos e o histórico de cada registro. Sistema e planilha devem tratar as mesmas operações, datas e valores. A conferência por conta ajuda a encontrar duplicidades que não aparecem na simples igualdade do balancete."
+            }
+          ],
+          "criterio": "Classifique contas e identifique uma duplicidade entre dois controles.",
+          "exercicios": [
+            {
+              "titulo": "Um plano de contas inicial",
+              "enunciado": [
+                "Distribua as contas Bancos, Clientes, Estoques, Fornecedores, Capital, Receita de vendas e CMV entre ativo, passivo, patrimônio líquido, receitas e custos. Indique a natureza usual do saldo de cada grupo."
+              ],
+              "passos": [
+                "Ativo: Bancos, Clientes e Estoques; natureza usual devedora.",
+                "Passivo: Fornecedores; natureza usual credora.",
+                "Patrimônio líquido: Capital; natureza usual credora.",
+                "Receitas: Receita de vendas; natureza usual credora.",
+                "Custos: CMV; natureza usual devedora. Contas retificadoras e situações específicas exigem análise própria."
+              ],
+              "resposta": "Três contas de ativo, uma de passivo, uma de PL, uma de receita e uma de custo.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "pp-00-e01"
+            },
+            {
+              "titulo": "A duplicidade que passou pelo balancete",
+              "enunciado": [
+                "No sistema, Estoques tem R$ 8.000,00 e Fornecedores, R$ 5.000,00. Na planilha, os saldos são R$ 9.000,00 e R$ 6.000,00. Os demais saldos coincidem. Uma compra a prazo de R$ 1.000,00 foi incluída duas vezes na planilha. Explique a correção."
+              ],
+              "passos": [
+                "A duplicidade aumentou Estoques e Fornecedores em R$ 1.000,00 cada.",
+                "O balancete permaneceu equilibrado, pois o mesmo erro aumentou débitos e créditos.",
+                "Remova da planilha o lançamento duplicado, mantendo o registro comprovado pelo documento.",
+                "Depois da correção, Estoques volta a R$ 8.000,00 e Fornecedores a R$ 5.000,00; confira também a lista de operações do período."
+              ],
+              "resposta": "Excluir a duplicidade da planilha e reconciliar os saldos de R$ 8.000,00 e R$ 5.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [],
+              "id": "pp-00-e02"
+            }
+          ],
+          "id": "pp-00"
+        },
+        {
+          "numero": 1,
+          "parte": "Implantação",
+          "titulo": "Constituição e investimentos",
+          "resumo": "Registre o capital e os primeiros movimentos de caixa, bancos e aplicações.",
+          "objetivos": [
+            "Distinguir capital subscrito e integralizado.",
+            "Registrar integralização em dinheiro e em bens.",
+            "Acompanhar transferências e rendimentos de aplicações."
+          ],
+          "licoes": [
+            {
+              "titulo": "Subscrição e integralização",
+              "texto": "A subscrição registra o compromisso de aporte. A integralização representa sua realização em dinheiro ou bens. O valor ainda a integralizar é apresentado como redução do capital subscrito no patrimônio líquido."
+            },
+            {
+              "titulo": "Movimentação dos recursos",
+              "texto": "Transferir dinheiro do caixa para o banco ou do banco para uma aplicação muda a composição do ativo. O rendimento da aplicação constitui um fato adicional, a ser apropriado ao período a que se refere."
+            }
+          ],
+          "criterio": "Reconcilie capital subscrito, parcela pendente e ativos efetivamente recebidos.",
+          "exercicios": [
+            {
+              "titulo": "Capital parcialmente integralizado",
+              "enunciado": [
+                "Foi subscrito capital de R$ 80.000,00. Foram integralizados R$ 60.000,00 em dinheiro e R$ 10.000,00 em equipamentos; R$ 10.000,00 permanecem pendentes. Em seguida, R$ 40.000,00 do caixa são depositados no banco. Registre e apure a posição final."
+              ],
+              "passos": [
+                "Subscrição: D — Capital a integralizar R$ 80.000,00; C — Capital subscrito R$ 80.000,00.",
+                "Integralização: D — Caixa R$ 60.000,00; D — Equipamentos R$ 10.000,00; C — Capital a integralizar R$ 70.000,00.",
+                "Depósito: D — Bancos R$ 40.000,00; C — Caixa R$ 40.000,00.",
+                "Saldos: Caixa R$ 20.000,00; Bancos R$ 40.000,00; Equipamentos R$ 10.000,00. Ativo total de R$ 70.000,00.",
+                "PL: capital subscrito de R$ 80.000,00 menos parcela a integralizar de R$ 10.000,00 = R$ 70.000,00."
+              ],
+              "resposta": "Ativo e patrimônio líquido de R$ 70.000,00; capital ainda a integralizar de R$ 10.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "60000+10000",
+                  70000
+                ],
+                [
+                  "80000-10000",
+                  70000
+                ]
+              ],
+              "id": "pp-01-e01"
+            },
+            {
+              "titulo": "Aplicação e rendimento",
+              "enunciado": [
+                "A empresa aplica R$ 10.000,00 por um mês, com rendimento de 1% no período. O valor é resgatado integralmente ao final. Para este exercício, não há tarifas nem tributos. Registre aplicação, rendimento e resgate."
+              ],
+              "passos": [
+                "Aplicação: D — Aplicações financeiras R$ 10.000,00; C — Bancos R$ 10.000,00.",
+                "Rendimento: R$ 10.000,00 × 1% = R$ 100,00. D — Aplicações financeiras R$ 100,00; C — Receita financeira R$ 100,00.",
+                "Resgate: D — Bancos R$ 10.100,00; C — Aplicações financeiras R$ 10.100,00.",
+                "A aplicação é zerada no resgate; a receita do período é apenas o rendimento de R$ 100,00."
+              ],
+              "resposta": "Resgate de R$ 10.100,00 e receita financeira de R$ 100,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "10000*1.01",
+                  10100
+                ]
+              ],
+              "id": "pp-01-e02"
+            }
+          ],
+          "id": "pp-01"
+        },
+        {
+          "numero": 2,
+          "parte": "Implantação",
+          "titulo": "Estrutura operacional e materiais",
+          "resumo": "Organize os insumos e separe os valores destinados a cada setor.",
+          "objetivos": [
+            "Compor o custo dos materiais adquiridos.",
+            "Controlar entradas, requisições e saldo de matérias-primas.",
+            "Distribuir gastos conforme sua utilização e responsabilidade."
+          ],
+          "licoes": [
+            {
+              "titulo": "Materiais e produção",
+              "texto": "A aquisição gera um estoque. A requisição transfere o material consumido para a produção em elaboração, conforme o controle de uso. Registre quantidade e valor para que o estoque físico e o contábil possam ser conciliados."
+            },
+            {
+              "titulo": "Controles por setor",
+              "texto": "Um gasto pode se relacionar à produção, à administração ou às vendas. A classificação e o rateio dependem de como o recurso é utilizado. Valores descontados dos funcionários devem ser separados da parcela suportada pela empresa."
+            }
+          ],
+          "criterio": "Demonstre quantidade e valor do material consumido e do saldo remanescente.",
+          "exercicios": [
+            {
+              "titulo": "Compra e requisição de matéria-prima",
+              "enunciado": [
+                "São compradas 100 unidades de matéria-prima por R$ 30,00 cada, com frete adicional de R$ 200,00. Não há tributos neste exercício. São requisitadas 60 unidades para a produção. Calcule custo unitário, valor requisitado e saldo final."
+              ],
+              "passos": [
+                "Custo total: 100 × R$ 30,00 + R$ 200,00 = R$ 3.200,00.",
+                "Custo unitário: R$ 3.200,00 ÷ 100 = R$ 32,00.",
+                "Requisição: 60 × R$ 32,00 = R$ 1.920,00. D — Produção em elaboração; C — Estoque de matérias-primas.",
+                "Saldo: 40 unidades × R$ 32,00 = R$ 1.280,00. Confira R$ 1.920,00 + R$ 1.280,00 = R$ 3.200,00."
+              ],
+              "resposta": "Custo unitário de R$ 32,00; consumo de R$ 1.920,00; estoque final de R$ 1.280,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "(100*30+200)/100",
+                  32
+                ],
+                [
+                  "60*32",
+                  1920
+                ],
+                [
+                  "40*32",
+                  1280
+                ]
+              ],
+              "id": "pp-02-e01"
+            },
+            {
+              "titulo": "Benefício de transporte por setor",
+              "enunciado": [
+                "Foram adquiridos benefícios de transporte de R$ 2.000,00. A participação dos funcionários, definida no enunciado, é de R$ 400,00. Da parcela suportada pela empresa, 75% pertencem à produção e 25% à administração. Calcule a distribuição; não aplique percentuais legais adicionais."
+              ],
+              "passos": [
+                "Parcela da empresa: R$ 2.000,00 − R$ 400,00 = R$ 1.600,00.",
+                "Produção: R$ 1.600,00 × 75% = R$ 1.200,00.",
+                "Administração: R$ 1.600,00 × 25% = R$ 400,00.",
+                "Os R$ 400,00 dos funcionários são acompanhados em controle próprio para o desconto correspondente, evitando tratá-los como gasto adicional da empresa."
+              ],
+              "resposta": "Produção: R$ 1.200,00; administração: R$ 400,00; participação dos funcionários: R$ 400,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "(2000-400)*0.75",
+                  1200
+                ]
+              ],
+              "id": "pp-02-e02"
+            }
+          ],
+          "id": "pp-02"
+        },
+        {
+          "numero": 3,
+          "parte": "Implantação",
+          "titulo": "Financiamento e contratos",
+          "resumo": "Separe principal, juros e o consumo de benefícios contratados.",
+          "objetivos": [
+            "Elaborar uma tabela simples de amortização.",
+            "Distinguir pagamento de principal e despesa financeira.",
+            "Apropriar aluguel e seguros segundo as condições do exercício."
+          ],
+          "licoes": [
+            {
+              "titulo": "Principal e juros",
+              "texto": "Em um financiamento, o saldo devedor representa a obrigação pelo principal. Os juros são calculados conforme as condições pactuadas e apropriados ao período. Uma prestação pode conter simultaneamente amortização da dívida e juros."
+            },
+            {
+              "titulo": "Prazos de utilização",
+              "texto": "O reconhecimento de aluguel e seguros acompanha o consumo do benefício segundo as premissas do caso. Identifique período, setor e forma de pagamento. Contratos mais complexos exigem analisar os critérios específicos de reconhecimento aplicáveis."
+            }
+          ],
+          "criterio": "Monte uma tabela que reconcilie prestação, juros, amortização e saldo devedor.",
+          "exercicios": [
+            {
+              "titulo": "Duas prestações pelo sistema francês",
+              "enunciado": [
+                "Um financiamento de R$ 20.000,00 será pago em duas prestações mensais iguais, com juros de 2% ao mês e primeira prestação em um mês. Use prestação = principal × taxa ÷ [1 − (1 + taxa)^(−n)]. Desconsidere outros encargos."
+              ],
+              "passos": [
+                "Prestação = 20.000 × 0,02 ÷ [1 − (1,02)^(−2)] = R$ 10.300,99, arredondada aos centavos.",
+                "Mês 1: juros de R$ 400,00; amortização de R$ 9.900,99; saldo de R$ 10.099,01.",
+                "Mês 2: juros de R$ 201,98; amortização de R$ 10.099,01; saldo de R$ 0,00.",
+                "As duas prestações somam R$ 20.601,98; os juros somam R$ 601,98. O principal amortizado é R$ 20.000,00."
+              ],
+              "resposta": "Duas prestações de R$ 10.300,99; juros totais de R$ 601,98.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "20000*0.02/(1-(1.02**-2))",
+                  10300.990099
+                ],
+                [
+                  "2*10300.99-20000",
+                  601.98
+                ]
+              ],
+              "id": "pp-03-e01"
+            },
+            {
+              "titulo": "Aluguel proporcional e seguro",
+              "enunciado": [
+                "Neste exercício simplificado, o aluguel de uso da produção é de R$ 3.000,00 por mês comercial de 30 dias. Houve 15 dias de uso, com pagamento no mês seguinte. Um seguro da administração, já registrado como antecipação por R$ 1.200,00, cobre 12 meses iguais; um mês foi consumido. Calcule as apropriações."
+              ],
+              "passos": [
+                "Aluguel do período: R$ 3.000,00 ÷ 30 × 15 = R$ 1.500,00.",
+                "Reconheça o custo da produção e a obrigação: D — Custo com aluguel; C — Aluguéis a pagar, por R$ 1.500,00.",
+                "Seguro consumido: R$ 1.200,00 ÷ 12 = R$ 100,00.",
+                "Aproprie D — Despesa administrativa com seguros; C — Seguros a apropriar, por R$ 100,00. Restam R$ 1.100,00 no ativo referente ao seguro."
+              ],
+              "resposta": "Custo de aluguel de R$ 1.500,00; despesa de seguro de R$ 100,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "3000/30*15",
+                  1500
+                ],
+                [
+                  "1200/12",
+                  100
+                ]
+              ],
+              "id": "pp-03-e02"
+            }
+          ],
+          "id": "pp-03"
+        },
+        {
+          "numero": 4,
+          "parte": "Implantação",
+          "titulo": "Imobilizado e ajustes",
+          "resumo": "Determine o custo de ativos operacionais e acompanhe sua utilização.",
+          "objetivos": [
+            "Distinguir custo de aquisição e tributos recuperáveis.",
+            "Compor o custo de uma aquisição importada com as premissas dadas.",
+            "Calcular depreciação linear e sua distribuição entre setores."
+          ],
+          "licoes": [
+            {
+              "titulo": "Custo do ativo",
+              "texto": "O custo do imobilizado considera a aquisição e os gastos diretamente atribuíveis a colocar o bem no local e na condição necessários ao funcionamento. Tributos recuperáveis são acompanhados separadamente. A análise depende dos direitos de recuperação definidos para a operação."
+            },
+            {
+              "titulo": "Depreciação e uso",
+              "texto": "O valor depreciável corresponde ao custo menos o valor residual. No método linear, esse valor é distribuído pela vida útil estimada. A depreciação de um ativo usado na produção compõe o custo de produção; a de uso administrativo é apropriada à despesa correspondente."
+            }
+          ],
+          "criterio": "Justifique o custo reconhecido e reconcilie custo, depreciação e valor contábil.",
+          "exercicios": [
+            {
+              "titulo": "Depreciação por setor",
+              "enunciado": [
+                "Um equipamento custa R$ 62.000,00, tem valor residual de R$ 2.000,00 e vida útil estimada de cinco anos. Adote depreciação linear mensal desde o início do mês, com 80% de uso na produção e 20% na administração. Calcule o primeiro mês."
+              ],
+              "passos": [
+                "Base depreciável: R$ 62.000,00 − R$ 2.000,00 = R$ 60.000,00.",
+                "Vida útil em meses: 5 × 12 = 60. Depreciação mensal: R$ 1.000,00.",
+                "Produção: R$ 800,00; administração: R$ 200,00.",
+                "Registro: D — Custo de depreciação R$ 800,00; D — Despesa de depreciação R$ 200,00; C — Depreciação acumulada R$ 1.000,00.",
+                "Valor contábil após um mês: R$ 62.000,00 − R$ 1.000,00 = R$ 61.000,00."
+              ],
+              "resposta": "Depreciação de R$ 1.000,00: R$ 800,00 para produção e R$ 200,00 para administração.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "(62000-2000)/(5*12)",
+                  1000
+                ],
+                [
+                  "62000-1000",
+                  61000
+                ]
+              ],
+              "id": "pp-04-e01"
+            },
+            {
+              "titulo": "Custo de uma máquina importada",
+              "enunciado": [
+                "Uma máquina tem preço de 10.000 unidades monetárias estrangeiras, convertido à taxa de R$ 5,00 por unidade na data relevante do exercício. Somam-se frete de R$ 3.000,00, seguro de R$ 1.000,00 e tributos não recuperáveis de R$ 6.000,00. Há ainda R$ 4.000,00 de tributos recuperáveis. Todos os gastos citados são necessários à aquisição e instalação; não há outros efeitos cambiais. Determine o custo do ativo."
+              ],
+              "passos": [
+                "Preço convertido: 10.000 × R$ 5,00 = R$ 50.000,00.",
+                "Gastos adicionais que integram o custo: R$ 3.000,00 + R$ 1.000,00 + R$ 6.000,00 = R$ 10.000,00.",
+                "Custo do imobilizado: R$ 60.000,00.",
+                "Os R$ 4.000,00 recuperáveis ficam em conta própria do ativo. Total dos valores a pagar ou pagos: R$ 64.000,00."
+              ],
+              "resposta": "Imobilizado de R$ 60.000,00 e tributos a recuperar de R$ 4.000,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "10000*5+3000+1000+6000",
+                  60000
+                ]
+              ],
+              "id": "pp-04-e02"
+            }
+          ],
+          "id": "pp-04"
+        },
+        {
+          "numero": 5,
+          "parte": "Operação e custos",
+          "titulo": "Folha de pagamento",
+          "resumo": "Separe remuneração, descontos, encargos e apropriações periódicas.",
+          "objetivos": [
+            "Distinguir salário bruto, líquido e encargos da empresa.",
+            "Distribuir os gastos de pessoal entre setores.",
+            "Calcular apropriações de férias e 13º com hipóteses expressas."
+          ],
+          "licoes": [
+            {
+              "titulo": "Composição da folha",
+              "texto": "O salário líquido é o valor bruto menos os descontos do funcionário. Os encargos suportados pela empresa constituem uma parcela adicional. O registro separa valores devidos aos funcionários e valores devidos a terceiros."
+            },
+            {
+              "titulo": "Apropriação ao período",
+              "texto": "O trabalho prestado no mês pode gerar benefícios a pagar posteriormente. A apropriação periódica reconhece o gasto no período de formação. Nos exercícios desta trilha, bases e percentuais são hipóteses fornecidas para treinar o cálculo."
+            }
+          ],
+          "criterio": "Reconcilie gasto da empresa com salários líquidos, retenções e encargos a pagar.",
+          "exercicios": [
+            {
+              "titulo": "Do bruto ao custo da folha",
+              "enunciado": [
+                "Salários brutos: R$ 12.000,00. Descontos dos funcionários: R$ 1.800,00. Encargos exclusivos da empresa: 20% dos salários, taxa didática deste enunciado. Distribua o gasto total em 80% para produção e 20% para administração."
+              ],
+              "passos": [
+                "Salários líquidos: R$ 12.000,00 − R$ 1.800,00 = R$ 10.200,00.",
+                "Encargos da empresa: R$ 12.000,00 × 20% = R$ 2.400,00.",
+                "Gasto total: R$ 14.400,00. Produção: R$ 11.520,00; administração: R$ 2.880,00.",
+                "Registro resumido: D — Custo de pessoal R$ 11.520,00; D — Despesa de pessoal R$ 2.880,00; C — Salários a pagar R$ 10.200,00; C — Retenções a recolher R$ 1.800,00; C — Encargos a recolher R$ 2.400,00.",
+                "As retenções já estão dentro do valor bruto e não devem ser somadas uma segunda vez ao gasto da empresa."
+              ],
+              "resposta": "Líquido: R$ 10.200,00; gasto total: R$ 14.400,00; produção: R$ 11.520,00; administração: R$ 2.880,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "12000*(1+0.2)",
+                  14400
+                ],
+                [
+                  "10200+1800+2400",
+                  14400
+                ],
+                [
+                  "14400*0.8",
+                  11520
+                ]
+              ],
+              "id": "pp-05-e01"
+            },
+            {
+              "titulo": "Apropriações mensais de benefícios",
+              "enunciado": [
+                "Base mensal de salários: R$ 9.000,00. Para este exercício, aproprie 1/12 para o 13º e 1/12 para férias, acrescidas de um terço. Aplique encargos didáticos de 20% sobre a soma das duas apropriações. Todos completaram o mês; não há saldos anteriores nem outros componentes."
+              ],
+              "passos": [
+                "13º: R$ 9.000,00 ÷ 12 = R$ 750,00.",
+                "Férias: R$ 750,00; adicional de um terço: R$ 250,00. Total de férias: R$ 1.000,00.",
+                "Base dos encargos do exercício: R$ 750,00 + R$ 1.000,00 = R$ 1.750,00.",
+                "Encargos: R$ 1.750,00 × 20% = R$ 350,00.",
+                "Apropriação total do mês: R$ 2.100,00, distribuída entre os setores conforme o trabalho realizado."
+              ],
+              "resposta": "13º: R$ 750,00; férias: R$ 1.000,00; encargos: R$ 350,00; total: R$ 2.100,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "(9000/12+9000/12*(1+1/3))*1.2",
+                  2100
+                ]
+              ],
+              "id": "pp-05-e02"
+            }
+          ],
+          "id": "pp-05"
+        },
+        {
+          "numero": 6,
+          "parte": "Operação e custos",
+          "titulo": "Gastos do período",
+          "resumo": "Reconheça os recursos consumidos e distribua seus valores de forma explicável.",
+          "objetivos": [
+            "Separar gasto de produção e despesa administrativa.",
+            "Aplicar critérios de distribuição coerentes com o consumo.",
+            "Registrar obrigações ainda não pagas e apropriações de antecipações."
+          ],
+          "licoes": [
+            {
+              "titulo": "Competência e pagamento",
+              "texto": "Uma conta de energia consumida no mês deve ser considerada na apuração daquele período, ainda que o pagamento ocorra depois. O registro reconhece a natureza do gasto e a obrigação correspondente."
+            },
+            {
+              "titulo": "Apropriação e rateio",
+              "texto": "Comece identificando o consumo diretamente mensurável. Para a parcela comum, use um critério justificado, como medição, área ou horas de máquina, conforme o recurso. Documentar o critério permite repetir e revisar o cálculo."
+            }
+          ],
+          "criterio": "Demonstre que as parcelas atribuídas a setores e produtos totalizam o gasto original.",
+          "exercicios": [
+            {
+              "titulo": "Energia por setor e produto",
+              "enunciado": [
+                "A conta de energia do mês é de R$ 3.000,00, com pagamento no mês seguinte. A medição atribui 80% à produção e 20% à administração. A parcela de produção é rateada entre os produtos A e B por horas de máquina: 200 horas e 100 horas, respectivamente."
+              ],
+              "passos": [
+                "Produção: R$ 3.000,00 × 80% = R$ 2.400,00. Administração: R$ 600,00.",
+                "Horas totais de produção: 300. Produto A: R$ 2.400,00 × 200/300 = R$ 1.600,00.",
+                "Produto B: R$ 2.400,00 × 100/300 = R$ 800,00.",
+                "Registro: D — Custo de energia R$ 2.400,00; D — Despesa de energia R$ 600,00; C — Energia a pagar R$ 3.000,00. Os controles auxiliares detalham o custo por produto."
+              ],
+              "resposta": "Produto A: R$ 1.600,00; produto B: R$ 800,00; administração: R$ 600,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "3000*0.8*200/300",
+                  1600
+                ],
+                [
+                  "1600+800+600",
+                  3000
+                ]
+              ],
+              "id": "pp-06-e01"
+            },
+            {
+              "titulo": "Seguro consumido no período",
+              "enunciado": [
+                "Um seguro anual de R$ 3.600,00 foi pago antecipadamente e registrado no ativo. Adote 12 meses iguais e aproprie um mês: 60% para a produção e 40% para a administração. Calcule os valores e o saldo do ativo após essa primeira apropriação."
+              ],
+              "passos": [
+                "Parcela mensal: R$ 3.600,00 ÷ 12 = R$ 300,00.",
+                "Custo da produção: R$ 180,00. Despesa administrativa: R$ 120,00.",
+                "Registro: D — Custo com seguros R$ 180,00; D — Despesa com seguros R$ 120,00; C — Seguros a apropriar R$ 300,00.",
+                "Saldo do ativo: R$ 3.600,00 − R$ 300,00 = R$ 3.300,00."
+              ],
+              "resposta": "Produção: R$ 180,00; administração: R$ 120,00; saldo antecipado: R$ 3.300,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "3600/12*0.6",
+                  180
+                ],
+                [
+                  "3600-3600/12",
+                  3300
+                ]
+              ],
+              "id": "pp-06-e02"
+            }
+          ],
+          "id": "pp-06"
+        },
+        {
+          "numero": 7,
+          "parte": "Operação e custos",
+          "titulo": "Mapa de custos",
+          "resumo": "Conecte materiais, mão de obra e custos indiretos ao custo dos produtos.",
+          "objetivos": [
+            "Organizar custos diretos por produto.",
+            "Ratear custos indiretos com critérios explícitos.",
+            "Apurar custo total e unitário pelo custeio por absorção."
+          ],
+          "licoes": [
+            {
+              "titulo": "Estrutura do mapa",
+              "texto": "O mapa de custos reúne materiais diretos, mão de obra direta e custos indiretos de produção. No custeio por absorção, os custos de produção são atribuídos aos produtos. Despesas administrativas e de vendas são acompanhadas separadamente."
+            },
+            {
+              "titulo": "Critérios e conferência",
+              "texto": "Uma parcela indireta exige um direcionador de distribuição. A escolha altera o custo atribuído a cada produto, mas não altera o total a distribuir. Confira se as parcelas rateadas somam o custo original e se as quantidades produzidas correspondem ao período."
+            }
+          ],
+          "criterio": "Apresente um mapa cujo custo total seja conciliável com os registros de produção.",
+          "exercicios": [
+            {
+              "titulo": "Um mapa para dois produtos",
+              "enunciado": [
+                "Produto A: materiais de R$ 12.000,00 e mão de obra de R$ 6.000,00. Produto B: materiais de R$ 8.000,00 e mão de obra de R$ 4.000,00. Custos indiretos totais: R$ 9.000,00, rateados por 300 horas de máquina para A e 150 para B. Produção acabada: 1.200 unidades de A e 500 de B. Não há estoques em elaboração inicial ou final."
+              ],
+              "passos": [
+                "Horas totais: 450. Custo indireto por hora: R$ 9.000,00 ÷ 450 = R$ 20,00.",
+                "A absorve R$ 6.000,00 de custos indiretos; B absorve R$ 3.000,00.",
+                "Custo total de A: R$ 12.000,00 + R$ 6.000,00 + R$ 6.000,00 = R$ 24.000,00. Custo unitário: R$ 20,00.",
+                "Custo total de B: R$ 8.000,00 + R$ 4.000,00 + R$ 3.000,00 = R$ 15.000,00. Custo unitário: R$ 30,00.",
+                "Total: R$ 39.000,00, correspondente a R$ 20.000,00 de materiais + R$ 10.000,00 de mão de obra + R$ 9.000,00 indiretos."
+              ],
+              "resposta": "A: R$ 24.000,00 e R$ 20,00/unidade. B: R$ 15.000,00 e R$ 30,00/unidade.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "9000*300/450",
+                  6000
+                ],
+                [
+                  "(12000+6000+6000)/1200",
+                  20
+                ],
+                [
+                  "(8000+4000+3000)/500",
+                  30
+                ]
+              ],
+              "id": "pp-07-e01"
+            },
+            {
+              "titulo": "O critério muda a distribuição",
+              "enunciado": [
+                "Distribua R$ 6.000,00 de custos indiretos em dois cenários. Por unidades: A produziu 100 e B, 200. Por horas de máquina: A consumiu 300 e B, 100. Compare e explique qual informação falta para escolher o critério."
+              ],
+              "passos": [
+                "Por unidades, o total é 300: A recebe R$ 2.000,00 e B recebe R$ 4.000,00.",
+                "Por horas, o total é 400: A recebe R$ 4.500,00 e B recebe R$ 1.500,00.",
+                "Em ambos, o total distribuído é R$ 6.000,00; muda a parcela de cada produto.",
+                "A escolha exige conhecer a origem do custo e qual medida representa melhor seu consumo. Um gasto ligado ao uso de máquinas pode ter relação mais direta com horas do que com unidades produzidas."
+              ],
+              "resposta": "Unidades: A R$ 2.000,00 / B R$ 4.000,00. Horas: A R$ 4.500,00 / B R$ 1.500,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "6000*100/300",
+                  2000
+                ],
+                [
+                  "6000*300/400",
+                  4500
+                ]
+              ],
+              "id": "pp-07-e02"
+            }
+          ],
+          "id": "pp-07"
+        },
+        {
+          "numero": 8,
+          "parte": "Operação e custos",
+          "titulo": "Preços, vendas e estoques",
+          "resumo": "Defina premissas de preço e acompanhe receita, tributos do caso e custo vendido.",
+          "objetivos": [
+            "Aplicar mark-up divisor com percentuais sobre a venda.",
+            "Separar receita bruta, deduções e receita líquida.",
+            "Registrar venda e baixa de produtos acabados."
+          ],
+          "licoes": [
+            {
+              "titulo": "Formação do preço",
+              "texto": "No mark-up divisor, os percentuais de despesas, tributos e margem são definidos sobre o preço de venda. O divisor corresponde à parcela do preço disponível para cobrir o custo. Identifique a base de cada percentual antes de calcular."
+            },
+            {
+              "titulo": "Do produto acabado à venda",
+              "texto": "A venda gera receita e um recebimento ou direito de receber. Em paralelo, a baixa do estoque transfere o custo do produto vendido ao resultado. Deduções da receita são registradas conforme as premissas tributárias declaradas no exercício."
+            }
+          ],
+          "criterio": "Reconcilie preço, deduções, margem, recebimento e baixa do estoque.",
+          "exercicios": [
+            {
+              "titulo": "Mark-up divisor",
+              "enunciado": [
+                "O custo unitário é de R$ 50,00. Sobre o preço de venda, considere tributos didáticos de 15%, despesas variáveis de 10% e margem de lucro desejada de 25%. Para uma venda a prazo de um mês, aplique acréscimo financeiro simples de 2% sobre o preço à vista, sem recalcular o mark-up. Determine os preços."
+              ],
+              "passos": [
+                "Percentuais sobre a venda: 15% + 10% + 25% = 50%.",
+                "Divisor: 1 − 0,50 = 0,50.",
+                "Preço à vista: R$ 50,00 ÷ 0,50 = R$ 100,00.",
+                "Conferência à vista: custo R$ 50,00 + tributos R$ 15,00 + despesas R$ 10,00 + margem R$ 25,00 = R$ 100,00.",
+                "Preço a prazo nas condições dadas: R$ 100,00 × 1,02 = R$ 102,00. O acréscimo é uma hipótese de formação de preço deste exercício."
+              ],
+              "resposta": "Preço à vista: R$ 100,00. Preço a prazo: R$ 102,00.",
+              "nivel": "Aplicação",
+              "verificacoes": [
+                [
+                  "50/(1-0.15-0.1-0.25)",
+                  100
+                ],
+                [
+                  "100*1.02",
+                  102
+                ]
+              ],
+              "id": "pp-08-e01"
+            },
+            {
+              "titulo": "Venda com recebimento parcial",
+              "enunciado": [
+                "Há 150 produtos em estoque, com custo unitário de R$ 60,00. São vendidas 100 unidades a R$ 120,00, com metade recebida no ato. Para este caso, as deduções tributárias da venda são de 10% da receita bruta. Calcule receita líquida, CPV, lucro bruto, recebíveis e estoque final."
+              ],
+              "passos": [
+                "Receita bruta: 100 × R$ 120,00 = R$ 12.000,00. Recebimento: R$ 6.000,00; Clientes: R$ 6.000,00.",
+                "Deduções: R$ 1.200,00. Receita líquida: R$ 10.800,00.",
+                "CPV: 100 × R$ 60,00 = R$ 6.000,00. Lucro bruto: R$ 4.800,00.",
+                "Estoque final: 50 unidades × R$ 60,00 = R$ 3.000,00.",
+                "Registros: D — Bancos R$ 6.000,00 e D — Clientes R$ 6.000,00 / C — Vendas R$ 12.000,00; D — Deduções R$ 1.200,00 / C — Tributos a recolher R$ 1.200,00; D — CPV R$ 6.000,00 / C — Produtos acabados R$ 6.000,00."
+              ],
+              "resposta": "Receita líquida R$ 10.800,00; CPV R$ 6.000,00; lucro bruto R$ 4.800,00; clientes R$ 6.000,00; estoque R$ 3.000,00.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "100*120*0.9-100*60",
+                  4800
+                ],
+                [
+                  "(150-100)*60",
+                  3000
+                ]
+              ],
+              "id": "pp-08-e02"
+            }
+          ],
+          "id": "pp-08"
+        },
+        {
+          "numero": 9,
+          "parte": "Fechamento",
+          "titulo": "Resultado e tributos do caso",
+          "resumo": "Estruture a apuração e aplique apenas as hipóteses tributárias fornecidas.",
+          "objetivos": [
+            "Apurar resultados bruto, operacional e antes dos tributos sobre o lucro.",
+            "Distinguir tributos sobre vendas e sobre o lucro.",
+            "Apresentar memória de cálculo com bases e percentuais declarados."
+          ],
+          "licoes": [
+            {
+              "titulo": "Apuração do resultado",
+              "texto": "A demonstração do resultado organiza receitas, deduções, custos e despesas do período. Separe as etapas do cálculo para permitir identificar de onde veio o resultado antes dos tributos sobre o lucro."
+            },
+            {
+              "titulo": "Hipóteses tributárias",
+              "texto": "Uma apuração tributária real envolve regime, período, bases, adições, exclusões e outras condições. Os exercícios desta seção fornecem um modelo simplificado com bases e taxas próprias. Essas premissas delimitam o problema e devem acompanhar a resolução."
+            }
+          ],
+          "criterio": "Demonstre a ponte entre receita bruta, resultado antes dos tributos e resultado líquido.",
+          "exercicios": [
+            {
+              "titulo": "Da receita bruta ao lucro líquido",
+              "enunciado": [
+                "Receita bruta: R$ 100.000,00; devoluções: R$ 5.000,00; tributos sobre vendas: R$ 10.000,00; CPV: R$ 45.000,00; despesas operacionais: R$ 22.000,00; receitas financeiras: R$ 2.000,00; despesas financeiras: R$ 3.000,00. Aplique, exclusivamente neste exercício, tributo hipotético de 20% sobre o resultado positivo antes desse tributo."
+              ],
+              "passos": [
+                "Receita líquida: R$ 100.000,00 − R$ 5.000,00 − R$ 10.000,00 = R$ 85.000,00.",
+                "Lucro bruto: R$ 85.000,00 − R$ 45.000,00 = R$ 40.000,00.",
+                "Resultado operacional antes do resultado financeiro: R$ 40.000,00 − R$ 22.000,00 = R$ 18.000,00.",
+                "Resultado antes do tributo hipotético: R$ 18.000,00 + R$ 2.000,00 − R$ 3.000,00 = R$ 17.000,00.",
+                "Tributo do caso: R$ 3.400,00. Lucro líquido: R$ 13.600,00."
+              ],
+              "resposta": "Resultado antes do tributo: R$ 17.000,00; tributo hipotético: R$ 3.400,00; lucro líquido: R$ 13.600,00.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "(100000-5000-10000-45000-22000+2000-3000)*0.8",
+                  13600
+                ]
+              ],
+              "id": "pp-09-e01"
+            },
+            {
+              "titulo": "Duas bases iguais em um modelo simplificado",
+              "enunciado": [
+                "Para este caso didático, o resultado e as bases de IRPJ e CSLL são iguais a R$ 30.000,00, sem ajustes. O enunciado define: IRPJ de 15% sobre a base, adicional de 10% sobre a parcela acima de R$ 20.000,00 e CSLL de 9% sobre a base. Use somente esse modelo, sem extrapolá-lo para outros períodos ou regimes."
+              ],
+              "passos": [
+                "IRPJ básico: R$ 30.000,00 × 15% = R$ 4.500,00.",
+                "Parcela acima do limite definido: R$ 10.000,00. Adicional: R$ 1.000,00.",
+                "IRPJ total do caso: R$ 5.500,00. CSLL: R$ 30.000,00 × 9% = R$ 2.700,00.",
+                "Total dos tributos sobre o lucro: R$ 8.200,00. Resultado após os tributos: R$ 21.800,00.",
+                "A memória de cálculo deve preservar o limite, o período e as bases definidos pelo problema; alterações dessas premissas exigiriam nova apuração."
+              ],
+              "resposta": "IRPJ de R$ 5.500,00; CSLL de R$ 2.700,00; resultado líquido de R$ 21.800,00.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "30000*0.15+(30000-20000)*0.1",
+                  5500
+                ],
+                [
+                  "30000-5500-30000*0.09",
+                  21800
+                ]
+              ],
+              "id": "pp-09-e02"
+            }
+          ],
+          "id": "pp-09"
+        },
+        {
+          "numero": 10,
+          "parte": "Fechamento",
+          "titulo": "Demonstrações e notas explicativas",
+          "resumo": "Encerre as contas de resultado e apresente os saldos com contexto.",
+          "objetivos": [
+            "Realizar lançamentos de encerramento.",
+            "Conferir a ligação entre resultado e patrimônio líquido.",
+            "Elaborar balanço e notas coerentes com os controles."
+          ],
+          "licoes": [
+            {
+              "titulo": "Encerramento das contas",
+              "texto": "As contas de receitas, custos e despesas são transferidas para a apuração do resultado. O saldo final é destinado à conta patrimonial apropriada no contexto do fechamento. Após esse processo, as contas de resultado do período ficam zeradas."
+            },
+            {
+              "titulo": "Demonstrações e notas",
+              "texto": "O balanço apresenta a posição patrimonial em uma data; a demonstração do resultado explica o desempenho ao longo do período. As notas detalham critérios, composições e informações necessárias para entender os valores apresentados."
+            }
+          ],
+          "criterio": "Produza relatórios em que o resultado e a equação patrimonial sejam conciliáveis.",
+          "exercicios": [
+            {
+              "titulo": "Encerrando receitas e despesas",
+              "enunciado": [
+                "Antes do encerramento, há Receita de vendas de R$ 50.000,00, CMV de R$ 25.000,00, despesas operacionais de R$ 10.000,00 e despesa com tributos sobre o lucro já reconhecida de R$ 3.000,00. Use a conta Apuração do Resultado do Exercício (ARE) e depois transfira o lucro para Resultado acumulado no PL."
+              ],
+              "passos": [
+                "Encerre a receita: D — Receita de vendas R$ 50.000,00; C — ARE R$ 50.000,00.",
+                "Encerre os gastos: D — ARE R$ 38.000,00; C — CMV R$ 25.000,00; C — Despesas operacionais R$ 10.000,00; C — Despesa com tributos R$ 3.000,00.",
+                "O saldo credor da ARE é de R$ 12.000,00.",
+                "Transfira: D — ARE R$ 12.000,00; C — Resultado acumulado R$ 12.000,00.",
+                "Receita, custos, despesas e ARE ficam zerados. A destinação posterior do resultado é uma etapa distinta, fora das premissas deste caso."
+              ],
+              "resposta": "Lucro de R$ 12.000,00 transferido ao patrimônio líquido.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "50000-25000-10000-3000",
+                  12000
+                ]
+              ],
+              "id": "pp-10-e01"
+            },
+            {
+              "titulo": "Balanço e nota do imobilizado",
+              "enunciado": [
+                "Após o encerramento: Bancos R$ 25.000,00; Clientes R$ 15.000,00; Estoques R$ 20.000,00; Máquinas R$ 40.000,00; Depreciação acumulada R$ 5.000,00; Fornecedores R$ 18.000,00; Financiamentos R$ 22.000,00; Tributos a pagar R$ 5.000,00; Capital R$ 40.000,00; Resultado acumulado R$ 10.000,00. Confira a equação e prepare uma nota sintética do imobilizado, cuja depreciação segue método linear."
+              ],
+              "passos": [
+                "Ativo: R$ 25.000,00 + R$ 15.000,00 + R$ 20.000,00 + R$ 40.000,00 − R$ 5.000,00 = R$ 95.000,00.",
+                "Passivo: R$ 18.000,00 + R$ 22.000,00 + R$ 5.000,00 = R$ 45.000,00.",
+                "PL: R$ 40.000,00 + R$ 10.000,00 = R$ 50.000,00. Confira: R$ 95.000,00 = R$ 45.000,00 + R$ 50.000,00.",
+                "Nota sintética: máquinas registradas por custo de R$ 40.000,00, depreciação acumulada de R$ 5.000,00 e valor contábil líquido de R$ 35.000,00; método de depreciação linear.",
+                "Uma nota completa precisaria também dos dados de vida útil, movimentações e demais informações pertinentes; esses dados não foram fornecidos."
+              ],
+              "resposta": "Ativo R$ 95.000,00 = passivo R$ 45.000,00 + PL R$ 50.000,00; imobilizado líquido de R$ 35.000,00.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "25000+15000+20000+40000-5000",
+                  95000
+                ],
+                [
+                  "18000+22000+5000+40000+10000",
+                  95000
+                ]
+              ],
+              "id": "pp-10-e02"
+            }
+          ],
+          "id": "pp-10"
+        },
+        {
+          "numero": 11,
+          "parte": "Fechamento",
+          "titulo": "Diário, Razão e conferência final",
+          "resumo": "Finalize o trabalho com relatórios que retratem o mesmo período e os mesmos registros.",
+          "objetivos": [
+            "Distinguir organização cronológica e organização por conta.",
+            "Conferir movimentos e saldos antes de emitir os livros.",
+            "Verificar período, abertura, fechamento e consistência dos relatórios."
+          ],
+          "licoes": [
+            {
+              "titulo": "Dois olhares sobre os registros",
+              "texto": "O Diário acompanha os lançamentos em ordem cronológica. O Razão mostra o histórico de cada conta. As duas formas de apresentação precisam permitir chegar aos mesmos saldos e localizar as mesmas operações."
+            },
+            {
+              "titulo": "Conferência do conjunto",
+              "texto": "Antes da emissão final, confirme o intervalo de datas, a versão dos registros, os saldos e os procedimentos de encerramento. Os relatórios devem ser gerados após as correções e acompanhados dos termos pertinentes ao caso estudado."
+            }
+          ],
+          "criterio": "Reconstitua um saldo pelo Razão e descreva uma sequência de conferência antes da emissão final.",
+          "exercicios": [
+            {
+              "titulo": "Diário e Razão de um ciclo curto",
+              "enunciado": [
+                "Em sequência: aporte em caixa de R$ 10.000,00; compra à vista de estoque por R$ 4.000,00; venda a prazo de R$ 6.000,00, com custo de R$ 2.500,00. Sem tributos. Escreva o Diário resumido e encontre os saldos de Caixa, Estoques e Clientes pelo Razão."
+              ],
+              "passos": [
+                "Lançamento 1: D — Caixa R$ 10.000,00; C — Capital R$ 10.000,00.",
+                "Lançamento 2: D — Estoques R$ 4.000,00; C — Caixa R$ 4.000,00.",
+                "Lançamento 3: D — Clientes R$ 6.000,00; C — Receita de vendas R$ 6.000,00.",
+                "Lançamento 4: D — CMV R$ 2.500,00; C — Estoques R$ 2.500,00.",
+                "No Razão: Caixa = R$ 10.000,00 − R$ 4.000,00 = R$ 6.000,00; Estoques = R$ 4.000,00 − R$ 2.500,00 = R$ 1.500,00; Clientes = R$ 6.000,00.",
+                "Ativo total de R$ 13.500,00, explicado por capital de R$ 10.000,00 e resultado de R$ 3.500,00."
+              ],
+              "resposta": "Caixa R$ 6.000,00; Estoques R$ 1.500,00; Clientes R$ 6.000,00; resultado R$ 3.500,00.",
+              "nivel": "Integração",
+              "verificacoes": [
+                [
+                  "10000-4000+4000-2500+6000",
+                  13500
+                ]
+              ],
+              "id": "pp-11-e01"
+            },
+            {
+              "titulo": "Uma emissão que precisa ser refeita",
+              "enunciado": [
+                "O Diário foi emitido até o dia 30, mas o Razão foi exportado até o dia 27. O encerramento ocorreu no dia 30. No Razão exportado, contas de receitas ainda têm saldo. O que deve ser conferido antes de considerar os livros finais?"
+              ],
+              "passos": [
+                "Os relatórios retratam intervalos diferentes; o Razão não inclui o encerramento do dia 30.",
+                "Confirme se todos os lançamentos e ajustes do período estão registrados e se o encerramento foi concluído.",
+                "Emita novamente Diário, Razão e balancete para o mesmo intervalo, após os ajustes.",
+                "Confira saldos patrimoniais, zeramento das contas de resultado após o encerramento e correspondência com as demonstrações.",
+                "Verifique os termos de abertura e fechamento aplicáveis à atividade e preserve uma versão final coerente dos relatórios."
+              ],
+              "resposta": "Reemitir os relatórios para o mesmo período, incluindo o encerramento, e reconciliar saldos e demonstrações.",
+              "nivel": "Fundamentos",
+              "verificacoes": [],
+              "id": "pp-11-e02"
+            }
+          ],
+          "id": "pp-11"
+        }
+      ]
+    }
+  ],
+  "glossario": [
+    {
+      "termo": "Ativo",
+      "definicao": "Recurso econômico presente controlado pela entidade como resultado de eventos passados."
+    },
+    {
+      "termo": "Passivo",
+      "definicao": "Obrigação presente de transferir um recurso econômico como resultado de eventos passados."
+    },
+    {
+      "termo": "Patrimônio líquido",
+      "definicao": "Participação residual nos ativos da entidade depois de deduzidos os passivos."
+    },
+    {
+      "termo": "Débito",
+      "definicao": "Lado de registro que, em regra, aumenta ativos e despesas. Seu efeito depende da natureza da conta."
+    },
+    {
+      "termo": "Crédito",
+      "definicao": "Lado de registro que, em regra, aumenta passivos, patrimônio líquido e receitas. Seu efeito depende da natureza da conta."
+    },
+    {
+      "termo": "Partidas dobradas",
+      "definicao": "Método em que o total debitado em cada lançamento é igual ao total creditado."
+    },
+    {
+      "termo": "Regime de competência",
+      "definicao": "Reconhecimento dos efeitos dos fatos nos períodos a que pertencem, independentemente do recebimento ou pagamento."
+    },
+    {
+      "termo": "Diário",
+      "definicao": "Livro que apresenta os lançamentos em ordem cronológica."
+    },
+    {
+      "termo": "Razão",
+      "definicao": "Organização dos lançamentos e saldos por conta contábil."
+    },
+    {
+      "termo": "Balancete",
+      "definicao": "Relação de contas e saldos utilizada, entre outras finalidades, para conferir igualdade entre débitos e créditos."
+    },
+    {
+      "termo": "Balanço patrimonial",
+      "definicao": "Demonstração da posição patrimonial e financeira em determinada data."
+    },
+    {
+      "termo": "Demonstração do resultado",
+      "definicao": "Demonstração que organiza receitas, custos e despesas para explicar o resultado de um período."
+    },
+    {
+      "termo": "Conta retificadora",
+      "definicao": "Conta de natureza oposta à do grupo que ajusta, apresentada para reduzir seu valor contábil."
+    },
+    {
+      "termo": "Conciliação bancária",
+      "definicao": "Conferência entre os registros da empresa e os do banco, com identificação e tratamento das diferenças."
+    },
+    {
+      "termo": "PEPS",
+      "definicao": "Primeiro que entra, primeiro que sai: atribuição às saídas dos custos das unidades mais antigas."
+    },
+    {
+      "termo": "Custo médio",
+      "definicao": "Método que utiliza um custo unitário médio ponderado pelos valores e quantidades disponíveis."
+    },
+    {
+      "termo": "CMV",
+      "definicao": "Custo das mercadorias vendidas, reconhecido no resultado quando da venda das mercadorias correspondentes."
+    },
+    {
+      "termo": "CPV",
+      "definicao": "Custo dos produtos vendidos, reconhecido no resultado quando da venda dos produtos correspondentes."
+    },
+    {
+      "termo": "Depreciação",
+      "definicao": "Alocação sistemática do valor depreciável de um ativo ao longo de sua vida útil."
+    },
+    {
+      "termo": "Valor residual",
+      "definicao": "Valor estimado que seria obtido com a alienação do ativo ao fim de sua vida útil, nas condições esperadas, líquido dos custos de alienação."
+    },
+    {
+      "termo": "Custeio por absorção",
+      "definicao": "Atribuição aos produtos dos custos de produção diretos e indiretos, fixos e variáveis."
+    },
+    {
+      "termo": "Rateio",
+      "definicao": "Distribuição de um valor comum entre objetos de custo, conforme um critério definido e documentado."
+    },
+    {
+      "termo": "Mark-up divisor",
+      "definicao": "Cálculo de preço pela divisão do custo pela parcela do preço que resta depois dos percentuais definidos sobre a venda."
+    },
+    {
+      "termo": "Valor presente",
+      "definicao": "Valor de um fluxo futuro descontado para uma data de referência segundo uma taxa e um prazo definidos."
+    },
+    {
+      "termo": "Notas explicativas",
+      "definicao": "Informações que complementam as demonstrações, detalhando políticas, composições, estimativas e contexto."
+    },
+    {
+      "termo": "ARE",
+      "definicao": "Apuração do Resultado do Exercício: conta usada neste material para reunir receitas, custos e despesas no encerramento."
+    }
+  ],
+  "referencias": [
+    {
+      "titulo": "CPC · Documentos emitidos",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/"
+    },
+    {
+      "titulo": "CPC 00 (R2) · Estrutura Conceitual",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=80"
+    },
+    {
+      "titulo": "CPC 16 (R1) · Estoques",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47"
+    },
+    {
+      "titulo": "CPC 27 · Ativo Imobilizado",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58"
+    }
+  ]
+}
